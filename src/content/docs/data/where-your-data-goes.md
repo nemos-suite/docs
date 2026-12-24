@@ -14,6 +14,8 @@ What leaves is what you send to the AI and the services **you** chose.
 | **Improve your notes** | Your notes and the transcript | The LLM model | Ollama |
 | **Chat** | Your question, your profile, your memories, your appointments for the next 7 days, excerpts of your notes | The LLM model | Ollama |
 | **Show a window** | A capture of that window and your question | The LLM model | A local model that can read images |
+| **Search the web** | The search. The pages it reads then go to the LLM model | The [search engine](../../computer/studios/#web-search) you chose | Turn off **Web search** in **Settings > Studios** |
+| **Let Nemos read your computer** | The active window, the clipboard or files from the allowed folders, when your request needs them | The LLM model | Ollama, or turn off **Computer control** in **Settings > Studios** |
 | **Call Nemos by its name** | The microphone's sound, as long as the window is open | An online speech recognition service | Leave the option unticked |
 | **Connect your calendar** | Nothing, Nemos reads it | | |
 | **Share a note** | What you chose | The connected service | Don't click **Send** |

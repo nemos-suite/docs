@@ -27,7 +27,7 @@ You never give tax advice: you send me to my accountant.
 - **Meeting prep**: brings you up to date before an appointment, from your notes.
 - **Priorities and focus**: pulls three priorities out of your jumbled list.
 
-The ones that read your screen or your files need [computer control](../../computer/control/).
+The ones that read your screen or your files need [computer control](../../computer/control/). Searching the web is a separate permission, **Web search**, on the agent's page.
 
 ## Call it
 

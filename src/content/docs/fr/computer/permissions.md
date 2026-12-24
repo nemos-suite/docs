@@ -11,7 +11,7 @@ Sous Linux avec Wayland, ce raccourci ne marche que si la fenêtre de Nemos est 
 
 ## Choisir le niveau de confirmation
 
-Dans **Réglages > Contrôle de l'ordinateur > Autorisations**. Le choix vaut pour Nemos et pour tous tes agents.
+Dans **Réglages > Studios > Contrôle de l'ordinateur > Autorisations** (clique sur **Régler** à côté de Contrôle de l'ordinateur). Le choix vaut pour Nemos et pour tous tes agents.
 
 | Mode | Ce qui part sans te demander |
 |---|---|

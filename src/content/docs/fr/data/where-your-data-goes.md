@@ -14,6 +14,8 @@ Ce qui sort, c'est ce que tu envoies à l'IA et aux services que **tu** as chois
 | **Améliores tes notes** | Tes notes et la transcription | Le modèle LLM | Ollama |
 | **Discutes** | Ta question, ton profil, tes souvenirs, tes rendez-vous des 7 prochains jours, des extraits de tes notes | Le modèle LLM | Ollama |
 | **Montres une fenêtre** | Une capture de cette fenêtre et ta question | Le modèle LLM | Un modèle local qui lit les images |
+| **Cherches sur le web** | La recherche. Les pages lues partent ensuite au modèle LLM | Le [moteur de recherche](../../computer/studios/#recherche-web) choisi | Couper **Recherche web** dans **Réglages > Studios** |
+| **Laisses Nemos lire ton ordinateur** | La fenêtre active, le presse-papiers ou des fichiers des dossiers autorisés, quand ta demande en a besoin | Le modèle LLM | Ollama, ou couper **Contrôle de l'ordinateur** dans **Réglages > Studios** |
 | **Appelles Nemos par son nom** | Le son du micro, tant que la fenêtre est ouverte | Un service de reconnaissance vocale en ligne | Laisser l'option décochée |
 | **Relies ton agenda** | Rien, Nemos le lit | | |
 | **Partages une note** | Ce que tu as choisi | Le service branché | Ne pas cliquer sur **Envoyer** |
