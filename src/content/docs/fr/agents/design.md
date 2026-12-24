@@ -12,4 +12,4 @@ Au départ, il n'y a que deux choses à régler :
 
 **Ajouter un élément** propose le reste, si tu en as besoin : logo (500 Ko au plus), ton, arrondi, ombre, bouton, carte, tableau, formulaire, navigation… Tu peux aussi importer un composant HTML.
 
-Chaque changement est enregistré aussitôt et montré en aperçu. Pour voir l'effet, demande une maquette dans [Dialogue](../../dialogue/documents/).
+Chaque changement est enregistré aussitôt et montré en aperçu. Pour voir l'effet, demande une maquette dans [Dialogue](../../chat/documents/).

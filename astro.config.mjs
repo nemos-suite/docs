@@ -12,8 +12,9 @@ const noBreak = {
 };
 
 const repo = "https://github.com/nemos-suite/docs";
-const section = (label, dir, pages, collapsed = true) => ({
-  label, collapsed, items: pages.map((p) => `${dir}/${p}`),
+// English at the root, French under /fr/: both share the same file names, so the language menu lands on the same page.
+const section = (label, fr, dir, pages, collapsed = true) => ({
+  label, translations: { fr }, collapsed, items: pages.map((p) => `${dir}/${p}`),
 });
 
 export default defineConfig({
@@ -25,29 +26,29 @@ export default defineConfig({
   integrations: [
     starlight({
       title: "Nemos",
-      description: "La documentation de Nemos Desktop, l'assistant IA gratuit et open source qui garde tes données sur ton ordinateur.",
+      description: "The documentation of Nemos Desktop, the free and open source AI assistant that keeps your data on your computer.",
       logo: { src: "./src/assets/logo.png", alt: "" },
       favicon: "/icon-192.png",
-      defaultLocale: "fr",
-      locales: { fr: { label: "Français", lang: "fr" } },
+      defaultLocale: "root",
+      locales: { root: { label: "English", lang: "en" }, fr: { label: "Français", lang: "fr" } },
       components: { Hero: "./src/components/Accueil.astro" },
       customCss: ["./src/styles/nemos.css"],
       social: [{ icon: "github", label: "GitHub", href: "https://github.com/nemos-suite/nemos-desktop" }],
       editLink: { baseUrl: `${repo}/edit/main/` },
       lastUpdated: true,
       sidebar: [
-        section("Démarrer", "demarrer", ["installer", "premier-lancement", "choisir-son-ia", "premiere-reunion", "tour-de-la-fenetre"], false),
-        section("Réunions", "reunions", ["enregistrer", "transcription", "ameliorer-ses-notes", "retrouver", "partager", "taches", "agenda", "consentement"], false),
-        section("Dialogue", "dialogue", ["discuter", "voix", "documents", "memoire"]),
-        section("Dictée", "dictee", ["dicter", "dictionnaire"]),
-        section("Assistant et ordinateur", "ordinateur", ["assistant", "controle", "autorisations"]),
-        section("Code", "code", ["sessions", "contexte-et-github"]),
-        section("Focus", "focus", ["se-concentrer"]),
-        section("Agents et skills", "agents", ["agents", "skills", "design"]),
-        section("Services connectés", "services", ["connecter", "mcp", "nemos-dans-d-autres-ia"]),
-        section("Modèles d'IA", "modeles", ["listes", "en-local", "couts"]),
-        section("Tes données", "donnees", ["ou-vont-tes-donnees", "sauvegarder", "fichiers"]),
-        section("Aide", "aide", ["raccourcis", "depannage", "mac-et-linux", "mises-a-jour"]),
+        section("Get started", "Démarrer", "start", ["install", "first-launch", "choose-your-ai", "first-meeting", "window-tour"], false),
+        section("Meetings", "Réunions", "meetings", ["record", "transcript", "improve-notes", "find", "share", "tasks", "calendar", "consent"], false),
+        section("Chat", "Dialogue", "chat", ["talk", "voice", "documents", "memory"]),
+        section("Dictation", "Dictée", "dictation", ["dictate", "dictionary"]),
+        section("Assistant and computer", "Assistant et ordinateur", "computer", ["assistant", "control", "permissions"]),
+        section("Code", "Code", "code", ["sessions", "context-and-github"]),
+        section("Focus", "Focus", "focus", ["stay-focused"]),
+        section("Agents and skills", "Agents et skills", "agents", ["agents", "skills", "design"]),
+        section("Connected services", "Services connectés", "services", ["connect", "mcp", "nemos-in-other-ai"]),
+        section("AI models", "Modèles d'IA", "models", ["lists", "local", "costs"]),
+        section("Your data", "Tes données", "data", ["where-your-data-goes", "backup", "files"]),
+        section("Help", "Aide", "help", ["shortcuts", "troubleshooting", "mac-and-linux", "updates"]),
       ],
     }),
   ],

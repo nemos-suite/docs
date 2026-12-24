@@ -2,18 +2,28 @@
 // The home's hero (replaces Starlight's Hero): the app's own sphere (public/sphere.js), which can be dragged; still when the system reduces animations.
 import Default from "@astrojs/starlight/components/Hero.astro";
 
-const isHome = Astro.locals.starlightRoute.entry.data.title === "Documentation de Nemos"; // the 404 page has a hero too
+const { entry, lang } = Astro.locals.starlightRoute;
+const isHome = ["Nemos documentation", "Documentation de Nemos"].includes(entry.data.title); // the 404 page has a hero too
+const t = lang === "fr" ? {
+  sphere: "La sphère de Nemos", titre: "Apprends à te servir de",
+  texte: "L'assistant gratuit qui prend tes notes de réunion, écrit sous ta dictée et agit sur ton ordinateur, où tes données restent rangées.",
+  installer: "Installer Nemos", note: "Prendre ma première note",
+} : {
+  sphere: "The Nemos sphere", titre: "Learn to use",
+  texte: "The free assistant that takes your meeting notes, writes what you dictate and acts on your computer, where your data stays.",
+  installer: "Install Nemos", note: "Take my first note",
+};
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 ---
 {!isHome && <Default><slot /></Default>}
 {isHome && <Fragment>
 <div class="accueil not-content">
-  <canvas id="sphere" width="230" height="230" role="img" aria-label="La sphère de Nemos"></canvas>
-  <h1 id="_top">Apprends à te servir de <span>Nemos</span></h1>
-  <p>L'assistant gratuit qui prend tes notes de réunion, écrit sous ta dictée et agit sur ton ordinateur, où tes données restent rangées.</p>
+  <canvas id="sphere" width="230" height="230" role="img" aria-label={t.sphere}></canvas>
+  <h1 id="_top">{t.titre} <span>Nemos</span></h1>
+  <p>{t.texte}</p>
   <div class="boutons">
-    <a class="plein" href="demarrer/installer/">Installer Nemos</a>
-    <a href="demarrer/premiere-reunion/">Prendre ma première note</a>
+    <a class="plein" href="start/install/">{t.installer}</a>
+    <a href="start/first-meeting/">{t.note}</a>
   </div>
 </div>
 <script is:inline src={`${base}sphere.js`}></script>

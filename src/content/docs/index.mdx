@@ -1,0 +1,31 @@
+---
+title: Nemos documentation
+description: Install Nemos Desktop, take meeting notes, dictate, chat with the assistant and keep your data on your own computer.
+template: splash
+editUrl: false
+lastUpdated: false
+hero:
+  title: Nemos documentation
+---
+import Cartes from "../../components/Cartes.astro";
+
+## Pick an app
+
+You can use just one of them. They share the same AI models and the same connected services.
+
+<Cartes cartes={[
+  { icone: "note", nom: "Meetings", texte: "Record a meeting with no bot in the call, and leave with a recap.", href: "meetings/record/" },
+  { icone: "bulle", nom: "Chat", texte: "Talk or write to Nemos: it knows your meetings, your calendar and your services.", href: "chat/talk/" },
+  { icone: "micro", nom: "Dictation", texte: "Hold a shortcut and speak: the text is typed where your cursor is.", href: "dictation/dictate/" },
+  { icone: "robot", nom: "Assistant", texte: "Show it your window: it explains what's there or drafts a reply.", href: "computer/assistant/" },
+  { icone: "code", nom: "Code", texte: "Run Claude Code, Codex, OpenCode, Vibe or Antigravity in your folders.", href: "code/sessions/" },
+  { icone: "cible", nom: "Focus", texte: "Break a task into steps and keep the timer in sight.", href: "focus/stay-focused/" },
+]} />
+
+## Common questions
+
+- [Which AI should I choose, and which one is free?](start/choose-your-ai/)
+- [What leaves my computer?](data/where-your-data-goes/)
+- [How do I run everything at home, without internet?](models/local/)
+- [Transcription is blocked, what do I do?](help/troubleshooting/#transcription-is-blocked)
+- [What's different on Mac and Linux?](help/mac-and-linux/)

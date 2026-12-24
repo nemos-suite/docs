@@ -4,13 +4,14 @@ Le site de documentation de [Nemos Desktop](https://github.com/nemos-suite/nemos
 
 ## Modifier une page
 
-Les pages sont des fichiers Markdown dans `src/content/docs/fr/`. Le plus simple : le lien « Modifier cette page » en bas de chacune. Un push sur `main` publie le site en une à deux minutes.
+Les pages sont des fichiers Markdown : l'anglais, langue par défaut, dans `src/content/docs/`, le français dans `src/content/docs/fr/`. Une page porte le même nom de fichier dans les deux langues : une modification se fait des deux côtés. Le plus simple : le lien « Modifier cette page » en bas de chacune. Un push sur `main` publie le site en une à deux minutes.
 
-Pour ajouter une page, crée le fichier avec un `title` et une `description`, puis ajoute son nom à la barre latérale dans `astro.config.mjs`.
+Pour ajouter une page, crée le fichier dans les deux langues avec un `title` et une `description`, puis ajoute son nom à la barre latérale dans `astro.config.mjs`.
 
 - **Liens internes** : relatifs, avec une barre à la fin (`../transcription/`). La CI échoue si un lien ne mène nulle part.
-- **Ton** : on tutoie, une action par étape, les libellés de l'application en gras et à l'identique.
-- **Captures** : dans `src/assets/`, sans donnée réelle.
+- **Ton** : on tutoie en français, une action par étape, les libellés de l'application en gras et à l'identique.
+- **Libellés anglais** : ceux de `public/i18n.js` dans nemos-desktop.
+- **Captures** : dans `src/assets/en/` et `src/assets/fr/`, sans donnée réelle.
 
 ## En local
 
@@ -18,7 +19,7 @@ Il faut Node 22.22 ou plus récent.
 
 ```sh
 npm ci
-npm run dev     # http://localhost:4321/docs/fr/
+npm run dev     # http://localhost:4321/docs/
 npm run build   # construit le site et vérifie les liens
 ```
 

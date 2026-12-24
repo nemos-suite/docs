@@ -22,7 +22,7 @@ Tu peux en ajouter d'autres avec leur commande de lancement, dans **Réglages > 
 
 L'outil s'ouvre dans un vrai terminal. Ses demandes d'autorisation sont les siennes : tu y réponds là, pas dans les réglages de Nemos.
 
-**Conversation** affiche la même session comme un chat, et `/` liste les commandes disponibles. <kbd>F6</kbd> sort du terminal au clavier.
+**Conversation** affiche la même session comme un chat, pour Claude Code et Codex, et `/` liste les commandes disponibles. <kbd>F6</kbd> sort du terminal au clavier.
 
 ## Reprendre
 

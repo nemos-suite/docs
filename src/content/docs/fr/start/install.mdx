@@ -1,0 +1,82 @@
+---
+title: Installer Nemos
+description: Télécharger Nemos Desktop et passer les avertissements de Windows, de macOS ou de Linux.
+---
+import { Tabs, TabItem } from "@astrojs/starlight/components";
+
+Nemos est une application de bureau, sans compte à créer. Télécharge la version de ton système et installe-la : il n'y a rien d'autre à préparer.
+
+<Tabs syncKey="os">
+<TabItem label="Windows">
+
+1. Télécharge [Nemos-Desktop-Setup.exe](https://github.com/nemos-suite/nemos-desktop/releases/latest/download/Nemos-Desktop-Setup.exe) et ouvre-le.
+2. Si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
+3. Clique sur **Installer**. Nemos s'installe pour toi seul, sans droits administrateur.
+4. Ouvre **Nemos** depuis le Bureau ou le menu Démarrer.
+
+</TabItem>
+<TabItem label="macOS">
+
+Il faut macOS 12 ou plus récent, sur un Mac Apple silicon ou Intel.
+
+1. Télécharge [Nemos-Desktop-macOS.dmg](https://github.com/nemos-suite/nemos-desktop/releases/latest/download/Nemos-Desktop-macOS.dmg), ouvre-le et glisse **Nemos Desktop** dans **Applications**.
+2. Ouvre Nemos. Quand macOS dit qu'il ne peut pas le vérifier, clique sur **OK**.
+3. Va dans **Réglages Système > Confidentialité et sécurité**, descends, puis clique sur **Ouvrir quand même** à côté de Nemos.
+
+Sur macOS 14 ou plus ancien, fais plutôt un clic droit sur Nemos dans Applications, puis **Ouvrir**.
+
+</TabItem>
+<TabItem label="Linux">
+
+Le paquet est prévu pour Ubuntu, Debian, Mint et leurs cousines.
+
+1. Télécharge le paquet [x64](https://github.com/nemos-suite/nemos-desktop/releases/latest/download/Nemos-Desktop-Linux-x64.deb), ou [arm64](https://github.com/nemos-suite/nemos-desktop/releases/latest/download/Nemos-Desktop-Linux-arm64.deb) pour un Raspberry Pi ou un portable ARM.
+2. Double-clique dessus et clique sur **Installer**, ou lance cette commande dans le dossier du téléchargement :
+
+   ```sh
+   sudo apt install ./Nemos-Desktop-Linux-x64.deb
+   ```
+
+3. Ouvre **Nemos** depuis le menu des applications.
+
+Sur Fedora, Arch ou une autre distribution, il faut [construire l'application depuis les sources](https://github.com/nemos-suite/nemos-desktop/blob/main/CONTRIBUTING.md#run-from-source).
+
+</TabItem>
+</Tabs>
+
+:::note[Pourquoi ces avertissements ?]
+L'application n'est pas encore signée. Windows et macOS préviennent pour tout programme dont ils ne connaissent pas l'éditeur.
+:::
+
+## Si ton antivirus réagit
+
+Avast et d'autres peuvent analyser Nemos ou le mettre en quarantaine. L'installation a en général abouti : attends une à deux minutes que l'analyse se termine, puis ouvre Nemos depuis le menu Démarrer.
+
+S'il est en quarantaine, restaure-le depuis l'antivirus, ajoute une exception pour `%LOCALAPPDATA%\Nemos`, puis relance l'installeur.
+
+## Vérifier le téléchargement
+
+Chaque version publie un fichier [SHA256SUMS.txt](https://github.com/nemos-suite/nemos-desktop/releases/latest/download/SHA256SUMS.txt). Compare l'empreinte de ton fichier avec celle qui y figure :
+
+```sh
+# Windows
+certutil -hashfile Nemos-Desktop-Setup.exe SHA256
+
+# macOS
+shasum -a 256 Nemos-Desktop-macOS.dmg
+
+# Linux
+sha256sum Nemos-Desktop-Linux-x64.deb
+```
+
+Si les deux diffèrent, le fichier est incomplet ou modifié : télécharge-le à nouveau.
+
+## Désinstaller
+
+- **Windows** : Paramètres > Applications > Applications installées > Nemos Desktop > Désinstaller. Nemos te demande s'il doit aussi effacer ta clé et tes conversations.
+- **macOS** : glisse Nemos d'Applications à la Corbeille.
+- **Linux** : `sudo apt remove nemos-desktop`.
+
+Sur Mac et Linux, tes données restent en place. Pour les effacer, supprime le [dossier de données](../../data/files/).
+
+La suite : [le premier lancement](../first-launch/).
