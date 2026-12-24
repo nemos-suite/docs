@@ -18,9 +18,7 @@ const section = (label, fr, dir, pages, collapsed = true) => ({
 });
 
 export default defineConfig({
-  // On a custom domain (docs.nemos-suite.com): change `site` and remove `base`. Links in pages are relative, they keep working.
-  site: "https://nemos-suite.github.io",
-  base: "/docs",
+  site: "https://docs.nemos-suite.com",
   trailingSlash: "always",
   markdown: { processor: satteri({ mdastPlugins: [noBreak] }) },
   integrations: [

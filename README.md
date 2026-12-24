@@ -1,6 +1,6 @@
 # Documentation de Nemos
 
-Le site de documentation de [Nemos Desktop](https://github.com/nemos-suite/nemos-desktop), publié sur **https://nemos-suite.github.io/docs/**.
+Le site de documentation de [Nemos Desktop](https://github.com/nemos-suite/nemos-desktop), publié sur **https://docs.nemos-suite.com/**.
 
 ## Modifier une page
 
@@ -19,7 +19,7 @@ Il faut Node 22.22 ou plus récent.
 
 ```sh
 npm ci
-npm run dev     # http://localhost:4321/docs/
+npm run dev     # http://localhost:4321/
 npm run build   # construit le site et vérifie les liens
 ```
 
