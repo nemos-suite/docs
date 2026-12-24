@@ -27,7 +27,7 @@ Tu ne donnes jamais de conseil fiscal : tu me renvoies vers mon comptable.
 - **Préparation de réunion** : fait le point avant un rendez-vous, à partir de tes notes.
 - **Priorités et focus** : tire trois priorités de ta liste en vrac.
 
-Ceux qui lisent ton écran ou tes fichiers ont besoin du [contrôle de l'ordinateur](../../computer/control/).
+Ceux qui lisent ton écran ou tes fichiers ont besoin du [contrôle de l'ordinateur](../../computer/control/). Chercher sur le web est une autorisation à part, **Recherche web**, sur la page de l'agent.
 
 ## L'appeler
 

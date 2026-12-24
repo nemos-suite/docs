@@ -12,7 +12,7 @@ The first time you open Nemos, a guide sets up the essentials in nine steps at m
 5. **Text to speech**: Nemos's voice.
 6. **Live**: the model that writes while people are talking, without waiting for the end. Optional.
 7. **Calendar**: to see your appointments when you open Nemos. See [Connect your calendar](../../meetings/calendar/).
-8. **Permissions**: turn on the **microphone**, speak, and check that the bar moves. **Computer access** is optional and off at first.
+8. **Permissions**: turn on the **microphone**, speak, and check that the bar moves. **Computer access** is on at first: Nemos asks before every action, but reads the active window, the clipboard and the allowed folders without asking. You can turn it off here, or later in **Settings > Studios**. See [Let Nemos act on your computer](../../computer/control/).
 9. **Shortcuts**: try the keys for dictating and for talking to Nemos.
 
 Click **Let's go!** and a mini-tutorial shows you around the window.

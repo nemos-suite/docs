@@ -39,7 +39,7 @@ export default defineConfig({
         section("Meetings", "Réunions", "meetings", ["record", "transcript", "improve-notes", "find", "share", "tasks", "calendar", "consent"], false),
         section("Chat", "Dialogue", "chat", ["talk", "voice", "documents", "memory"]),
         section("Dictation", "Dictée", "dictation", ["dictate", "dictionary"]),
-        section("Assistant and computer", "Assistant et ordinateur", "computer", ["assistant", "control", "permissions"]),
+        section("Assistant and computer", "Assistant et ordinateur", "computer", ["assistant", "studios", "control", "permissions"]),
         section("Code", "Code", "code", ["sessions", "context-and-github"]),
         section("Focus", "Focus", "focus", ["stay-focused"]),
         section("Agents and skills", "Agents et skills", "agents", ["agents", "skills", "design"]),

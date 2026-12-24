@@ -12,7 +12,7 @@ Au premier lancement, un guide règle l'essentiel en neuf étapes au plus. **Plu
 5. **Texte vers parole** : la voix de Nemos.
 6. **Live** : le modèle qui écrit pendant que les gens parlent, sans attendre la fin. Facultatif.
 7. **Agenda** : pour voir tes rendez-vous en ouvrant Nemos. Voir [Relier ton agenda](../../meetings/calendar/).
-8. **Autorisations** : active le **micro**, parle, et vérifie que la barre bouge. L'**accès à l'ordinateur** est facultatif et coupé au départ.
+8. **Autorisations** : active le **micro**, parle, et vérifie que la barre bouge. L'**accès à l'ordinateur** est activé au départ : Nemos demande avant chaque action, mais lit la fenêtre active, le presse-papiers et les dossiers autorisés sans demander. Tu peux le couper ici, ou plus tard dans **Réglages > Studios**. Voir [Laisser Nemos agir sur ton ordinateur](../../computer/control/).
 9. **Raccourcis** : essaie les touches pour dicter et pour parler à Nemos.
 
 Clique sur **C'est parti !** : un mini-tuto montre ensuite les zones de la fenêtre.
