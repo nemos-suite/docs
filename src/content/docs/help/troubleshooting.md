@@ -54,4 +54,6 @@ Look at **What was sent**, below the answer. You'll see whether the AI had the r
 
 [Open an issue on GitHub](https://github.com/nemos-suite/nemos-desktop/issues/new/choose) saying what you were doing, what happened, your system and your Nemos version (**Settings > General > Updates**).
 
+No GitHub account? Click a face under **Do you like Nemos?**, in the right-hand panel, and write your message: the team receives it by e-mail.
+
 The `nemos.log` file, in the [data folder](../../data/files/), often helps. Read it before attaching it, and never attach `MES_CLES.txt`.

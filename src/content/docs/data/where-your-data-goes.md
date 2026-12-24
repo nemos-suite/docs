@@ -18,6 +18,7 @@ What leaves is what you send to the AI and the services **you** chose.
 | **Connect your calendar** | Nothing, Nemos reads it | | |
 | **Share a note** | What you chose | The connected service | Don't click **Send** |
 | **Use an MCP server** | The tool's parameters. Its result then goes to the LLM model | The server you added | A local server and Ollama |
+| **Give your opinion** (the faces in the right-hand panel) | Your message, your e-mail if you add it, and the version of Nemos | The Nemos team, by e-mail | Don't send the form |
 
 Nemos also asks GitHub whether there is a new version, without saying anything about you. You can turn this off in **Settings > General > Updates**.
 

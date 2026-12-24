@@ -8,10 +8,12 @@ const t = lang === "fr" ? {
   sphere: "La sphère de Nemos", titre: "Apprends à te servir de",
   texte: "L'assistant gratuit qui prend tes notes de réunion, écrit sous ta dictée et agit sur ton ordinateur, où tes données restent rangées.",
   installer: "Installer Nemos", note: "Prendre ma première note",
+  autre: { nom: "Read in English", lang: "en", href: "../" },
 } : {
   sphere: "The Nemos sphere", titre: "Learn to use",
   texte: "The free assistant that takes your meeting notes, writes what you dictate and acts on your computer, where your data stays.",
   installer: "Install Nemos", note: "Take my first note",
+  autre: { nom: "Lire en français", lang: "fr", href: "fr/" },
 };
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 ---
@@ -25,6 +27,8 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
     <a class="plein" href="start/install/">{t.installer}</a>
     <a href="start/first-meeting/">{t.note}</a>
   </div>
+  {/* On a phone the home has no menu, so no language choice either. */}
+  <a class="autre-langue" href={t.autre.href} lang={t.autre.lang} hreflang={t.autre.lang}>{t.autre.nom}</a>
 </div>
 <script is:inline src={`${base}sphere.js`}></script>
 <script is:inline>

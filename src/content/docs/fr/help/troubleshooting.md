@@ -54,4 +54,6 @@ Regarde **Ce qui a été envoyé**, sous la réponse. Tu verras si l'IA avait la
 
 [Ouvre une issue sur GitHub](https://github.com/nemos-suite/nemos-desktop/issues/new/choose) en disant ce que tu faisais, ce qui s'est passé, ton système et ta version de Nemos (**Réglages > Général > Mises à jour**).
 
+Pas de compte GitHub ? Clique sur une tête sous **Nemos te plaît ?**, dans le panneau de droite, et écris ton message : l'équipe le reçoit par e-mail.
+
 Le journal `nemos.log`, dans le [dossier de données](../../data/files/), aide souvent. Relis-le avant de le joindre, et ne joins jamais `MES_CLES.txt`.

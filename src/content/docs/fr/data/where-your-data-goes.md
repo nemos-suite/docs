@@ -18,6 +18,7 @@ Ce qui sort, c'est ce que tu envoies à l'IA et aux services que **tu** as chois
 | **Relies ton agenda** | Rien, Nemos le lit | | |
 | **Partages une note** | Ce que tu as choisi | Le service branché | Ne pas cliquer sur **Envoyer** |
 | **Utilises un serveur MCP** | Les paramètres de l'outil. Son résultat part ensuite au modèle LLM | Le serveur que tu as ajouté | Un serveur local et Ollama |
+| **Donnes ton avis** (les têtes du panneau de droite) | Ton message, ton e-mail si tu l'ajoutes, et la version de Nemos | L'équipe de Nemos, par e-mail | Ne pas envoyer le formulaire |
 
 Nemos demande aussi à GitHub s'il existe une nouvelle version, sans rien dire de toi. Ça se coupe dans **Réglages > Général > Mises à jour**.
 
