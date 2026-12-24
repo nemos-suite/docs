@@ -29,7 +29,7 @@ Un modèle est le plan que suit le compte rendu. Survole la droite du bouton **A
 2. Clique sur **Nouveau modèle** et donne-lui un nom.
 3. Écris un titre de section par ligne, avec `##`. Entre parenthèses, en dessous, précise ce que tu attends.
 
-```md
+```text
 ## Résumé
 (trois phrases au plus)
 ## Verbatims

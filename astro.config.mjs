@@ -1,6 +1,15 @@
 import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 
+// French typography: no line may start with « ? », « : » or a closing quote.
+const noBreak = () => (tree) => {
+  const walk = (n) => {
+    if (n.type === "text") n.value = n.value.replace(/ (?=[?!:;»])/g, "\u00a0").replace(/« /g, "«\u00a0");
+    if (n.tagName !== "code") n.children?.forEach(walk);
+  };
+  walk(tree);
+};
+
 const repo = "https://github.com/nemos-suite/docs";
 const section = (label, dir, pages, collapsed = true) => ({
   label, collapsed, items: pages.map((p) => `${dir}/${p}`),
@@ -11,6 +20,7 @@ export default defineConfig({
   site: "https://nemos-suite.github.io",
   base: "/docs",
   trailingSlash: "always",
+  markdown: { rehypePlugins: [noBreak] },
   integrations: [
     starlight({
       title: "Nemos",
@@ -19,6 +29,7 @@ export default defineConfig({
       favicon: "/icon-192.png",
       defaultLocale: "fr",
       locales: { fr: { label: "Français", lang: "fr" } },
+      components: { Hero: "./src/components/Accueil.astro" },
       customCss: ["./src/styles/nemos.css"],
       social: [{ icon: "github", label: "GitHub", href: "https://github.com/nemos-suite/nemos-desktop" }],
       editLink: { baseUrl: `${repo}/edit/main/` },
