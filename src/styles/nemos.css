@@ -1,0 +1,134 @@
+/* Nemos's look on Starlight: the values are the app's tokens (nemos-desktop, public/style.css). */
+:root {
+  --sl-font: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --titre: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --degrade: linear-gradient(100deg, #6c3fe8 0%, #7c4dff 55%, #c25bc4 80%, #ff9240 100%);
+  --degrade-texte: linear-gradient(135deg, #7c4dff 0%, #a53fca 45%, #c2416f 72%, #c44e1c 100%);
+  --sl-content-width: 46rem;
+  --sl-sidebar-width: 18.5rem;
+  --sl-text-h1: 2.4rem;
+  --sl-text-h2: 1.6rem;
+  --sl-text-h3: 1.25rem;
+  --rayon: 18px;
+}
+
+:root[data-theme="light"] {
+  --sl-color-white: #1f1835;
+  --sl-color-gray-1: #2a2140;
+  --sl-color-gray-2: #4a4362;
+  --sl-color-gray-3: #6b6585;
+  --sl-color-gray-4: #8b84a0;
+  --sl-color-gray-5: #e2d9fb;
+  --sl-color-gray-6: #f3efff;
+  --sl-color-gray-7: #faf8ff;
+  --sl-color-black: #fdfcff;
+  --sl-color-accent-low: #efe8ff;
+  --sl-color-accent: #6c3fe8;
+  --sl-color-accent-high: #3a2a72;
+  --sl-color-text-accent: #5a2fd6;
+  --sl-color-hairline: #ece8f4;
+  --sl-color-hairline-light: #ece8f4;
+  --surface: #ffffff;
+  --rond: #f3efff;
+  --ombre: 0 8px 26px rgba(90, 47, 214, 0.08);
+}
+
+:root[data-theme="dark"] {
+  --sl-color-white: #ffffff;
+  --sl-color-gray-1: #f3efff;
+  --sl-color-gray-2: #d5cde8;
+  --sl-color-gray-3: #a89fc2;
+  --sl-color-gray-4: #6f6690;
+  --sl-color-gray-5: #3f3660;
+  --sl-color-gray-6: #271f41;
+  --sl-color-gray-7: #1f1833;
+  --sl-color-black: #171127;
+  --sl-color-accent-low: #33265f;
+  --sl-color-accent: #8f68ff;
+  --sl-color-accent-high: #d9ccff;
+  --sl-color-text-accent: #b9a6f5;
+  --sl-color-hairline: #30274d;
+  --sl-color-hairline-light: #30274d;
+  --surface: #1f1833;
+  --rond: #33265f;
+  --degrade-texte: linear-gradient(135deg, #b9a6f5 0%, #d58be0 45%, #ec608e 72%, #ff9240 100%);
+  --ombre: 0 8px 26px rgba(0, 0, 0, 0.25);
+}
+
+/* The app's background: a glow in the top right corner */
+body {
+  background:
+    radial-gradient(circle at 100% 0%, rgba(124, 77, 255, 0.1) 0, rgba(236, 96, 142, 0.07) 14%, rgba(255, 146, 64, 0.06) 22%, transparent 34%) no-repeat fixed,
+    var(--sl-color-black);
+}
+.page > .header { background: color-mix(in srgb, var(--sl-color-black) 82%, transparent); backdrop-filter: blur(14px); }
+.sidebar-pane { background: color-mix(in srgb, var(--sl-color-gray-7) 70%, transparent); }
+@media (max-width: 49.99rem) { .sidebar-pane { background: var(--sl-color-black); } }
+
+.site-title { color: var(--sl-color-white); letter-spacing: 0.02em; font-family: var(--titre); }
+.site-title img { height: 2rem; border-radius: 50%; }
+
+h1, h2, h3, h4 { font-family: var(--titre); letter-spacing: -0.01em; text-wrap: balance; }
+.sl-markdown-content h2 { margin-top: 2.6rem; }
+
+/* Navigation: pills, like the app's tabs */
+.sidebar-content a { border-radius: 999px; padding-inline: 0.85rem; }
+.sidebar-content a:hover { background: var(--sl-color-gray-6); }
+.sidebar-content a[aria-current="page"],
+.sidebar-content a[aria-current="page"]:hover {
+  background: var(--degrade);
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(124, 77, 255, 0.25);
+}
+button[data-open-modal] { border-radius: 999px; background: var(--surface); }
+
+.sl-markdown-content img:not(.brut) { border-radius: var(--rayon); border: 1px solid var(--sl-color-hairline); box-shadow: var(--ombre); }
+.sl-markdown-content kbd {
+  display: inline-block; padding: 0.05em 0.5em; border: 1px solid var(--sl-color-gray-5); border-bottom-width: 2px; border-radius: 8px;
+  background: var(--surface); color: var(--sl-color-text-accent); font: 600 0.85em/1.5 var(--sl-font); white-space: nowrap;
+}
+.sl-markdown-content :not(pre) > code { border-radius: 6px; }
+.starlight-aside { border-radius: var(--rayon); border-inline-start: 0; }
+.pagination-links a { border-radius: var(--rayon); background: var(--surface); box-shadow: var(--ombre); }
+
+/* Numbered steps: a lilac disc, as in the app's guide */
+.sl-markdown-content ol { list-style: none; padding: 0; counter-reset: etape; }
+.sl-markdown-content ol > li { counter-increment: etape; position: relative; padding-inline-start: 2.75rem; min-height: 1.9rem; }
+.sl-markdown-content ol > li + li { margin-top: 0.8rem; }
+.sl-markdown-content ol > li::before {
+  content: counter(etape); position: absolute; inset-inline-start: 0; top: 0; width: 1.9rem; height: 1.9rem; border-radius: 50%;
+  display: grid; place-items: center; background: var(--rond); color: var(--sl-color-text-accent); font-weight: 700; font-size: 0.9rem;
+}
+
+/* Wide tables scroll inside their own box */
+.sl-markdown-content table { display: block; overflow-x: auto; }
+.sl-markdown-content th { white-space: nowrap; }
+
+/* Home */
+.accueil { text-align: center; padding-top: 0.5rem; }
+.accueil canvas { width: 230px; height: 230px; display: block; margin: 0 auto; cursor: grab; touch-action: pan-y; }
+.accueil .titre { font: 700 clamp(2rem, 5vw, 3rem)/1.15 var(--titre); color: var(--sl-color-white); margin: 0.4rem 0 0; text-wrap: balance; }
+.accueil .titre span { background: var(--degrade-texte); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.accueil p { max-width: 36rem; margin: 1rem auto 0; font-size: 1.1rem; color: var(--sl-color-gray-2); }
+.boutons { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin-top: 1.5rem; }
+.boutons a {
+  margin: 0; padding: 0.65rem 1.4rem; border-radius: 999px; border: 1px solid var(--sl-color-gray-5); background: var(--surface);
+  color: var(--sl-color-text-accent); font-weight: 600; text-decoration: none;
+}
+.boutons a:hover { border-color: var(--sl-color-accent); }
+.boutons a.plein { background: linear-gradient(100deg, #6c3fe8, #7c4dff 60%, #a53fca); border-color: transparent; color: #fff; box-shadow: 0 8px 20px rgba(124, 77, 255, 0.28); }
+
+.cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr)); gap: 1rem; margin-top: 1.25rem; }
+.sl-markdown-content .cartes > a {
+  margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 0.6rem 0.9rem; align-items: center; align-content: start; padding: 1.25rem;
+  border: 1px solid var(--sl-color-hairline); border-radius: var(--rayon); background: var(--surface); box-shadow: var(--ombre);
+  color: inherit; text-decoration: none; transition: border-color 0.15s;
+}
+.sl-markdown-content .cartes > a:hover { border-color: var(--sl-color-accent); }
+.cartes .rond { width: 2.75rem; height: 2.75rem; border-radius: 50%; display: grid; place-items: center; background: var(--rond); color: var(--sl-color-text-accent); }
+.cartes strong { font-size: 1.1rem; color: var(--sl-color-white); }
+.cartes .texte { grid-column: 1 / -1; font-size: 0.95rem; line-height: 1.5; color: var(--sl-color-gray-3); }
+
+:focus-visible { outline: 3px solid var(--sl-color-accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

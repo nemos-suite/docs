@@ -1,0 +1,34 @@
+---
+title: Documentation de Nemos
+description: Installer Nemos Desktop, prendre des notes de réunion, dicter, discuter avec l'assistant et garder ses données chez soi.
+template: splash
+editUrl: false
+lastUpdated: false
+hero:
+  title: ""
+---
+import Accueil from "../../../components/Accueil.astro";
+import Cartes from "../../../components/Cartes.astro";
+
+<Accueil />
+
+## Choisis une app
+
+Tu peux n'en utiliser qu'une. Elles partagent les mêmes modèles d'IA et les mêmes services connectés.
+
+<Cartes cartes={[
+  { icone: "note", nom: "Réunions", texte: "Enregistre une réunion sans bot dans l'appel et repars avec un compte rendu.", href: "reunions/enregistrer/" },
+  { icone: "bulle", nom: "Dialogue", texte: "Parle à Nemos ou écris-lui : il connaît tes réunions, ton agenda et tes services.", href: "dialogue/discuter/" },
+  { icone: "micro", nom: "Dictée", texte: "Maintiens un raccourci et parle : le texte s'écrit là où est ton curseur.", href: "dictee/dicter/" },
+  { icone: "robot", nom: "Assistant", texte: "Montre-lui ta fenêtre, il t'explique ou te rédige un brouillon.", href: "ordinateur/assistant/" },
+  { icone: "code", nom: "Code", texte: "Pilote Claude Code, Codex, OpenCode, Vibe ou Antigravity dans tes dossiers.", href: "code/sessions/" },
+  { icone: "cible", nom: "Focus", texte: "Découpe une tâche en étapes et garde le chrono sous les yeux.", href: "focus/se-concentrer/" },
+]} />
+
+## Les questions qui reviennent
+
+- [Quelle IA choisir, et laquelle est gratuite ?](demarrer/choisir-son-ia/)
+- [Qu'est-ce qui sort de mon ordinateur ?](donnees/ou-vont-tes-donnees/)
+- [Comment tout faire tourner chez moi, sans internet ?](modeles/en-local/)
+- [La transcription est bloquée, que faire ?](aide/depannage/#la-transcription-est-bloquée)
+- [Qu'est-ce qui change sur Mac et sur Linux ?](aide/mac-et-linux/)
