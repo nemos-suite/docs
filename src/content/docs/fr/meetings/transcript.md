@@ -33,6 +33,6 @@ Le compte rendu, lui, est rédigé dans la langue de Nemos.
 
 ## Où part l'audio ?
 
-Vers le modèle de transcription que tu as choisi. Une pastille en haut de la note indique où elle a été traitée. L'audio est effacé de ton ordinateur dès qu'il est transcrit : seul le texte reste.
+Vers le modèle de transcription que tu as choisi. La pastille en haut de la note l'affiche. Clique dessus pour prendre un autre modèle de ta liste pour la suite de cette réunion, sans changer tes réglages. L'audio est effacé de ton ordinateur dès qu'il est transcrit : seul le texte reste.
 
 Si la transcription se bloque, l'audio est gardé et rien n'est perdu. Voir [La transcription est bloquée](../../help/troubleshooting/#la-transcription-est-bloquée).

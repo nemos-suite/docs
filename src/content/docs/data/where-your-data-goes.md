@@ -21,6 +21,7 @@ What leaves is what you send to the AI and the services **you** chose.
 | **Share a note** | What you chose | The connected service | Don't click **Send** |
 | **Use an MCP server** | The tool's parameters. Its result then goes to the LLM model | The server you added | A local server and Ollama |
 | **Give your opinion** (the faces in the right-hand panel) | Your message, your e-mail if you add it, and the version of Nemos | The Nemos team, by e-mail | Don't send the form |
+| **Report a poor result** (the flag at the top of the apps) | Your message, the version of Nemos, your e-mail if you add it, and the conversation shown in the form | The Nemos team, by e-mail | Untick **Attach the conversation**, or delete parts of it |
 
 Nemos also asks GitHub whether there is a new version, without saying anything about you. You can turn this off in **Settings > General > Updates**.
 
@@ -31,7 +32,7 @@ Google may use what you send with a free key, meeting audio included, to improve
 ## See what was sent
 
 - Below an answer, **What was sent** shows what the AI read.
-- At the top of a note, a badge says where its audio was transcribed.
+- At the top of a note, a badge says which model transcribed it.
 - **Settings > Data and backup > See the activity** lists the actions of the last 90 days.
 
 ## Go further

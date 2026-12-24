@@ -21,6 +21,7 @@ Ce qui sort, c'est ce que tu envoies à l'IA et aux services que **tu** as chois
 | **Partages une note** | Ce que tu as choisi | Le service branché | Ne pas cliquer sur **Envoyer** |
 | **Utilises un serveur MCP** | Les paramètres de l'outil. Son résultat part ensuite au modèle LLM | Le serveur que tu as ajouté | Un serveur local et Ollama |
 | **Donnes ton avis** (les têtes du panneau de droite) | Ton message, ton e-mail si tu l'ajoutes, et la version de Nemos | L'équipe de Nemos, par e-mail | Ne pas envoyer le formulaire |
+| **Signales un résultat décevant** (le drapeau en haut des apps) | Ton message, la version de Nemos, ton e-mail si tu l'ajoutes, et la conversation affichée dans le formulaire | L'équipe de Nemos, par e-mail | Décocher **Joindre la conversation**, ou en effacer des passages |
 
 Nemos demande aussi à GitHub s'il existe une nouvelle version, sans rien dire de toi. Ça se coupe dans **Réglages > Général > Mises à jour**.
 
@@ -31,7 +32,7 @@ Google peut utiliser ce que tu envoies avec une clé gratuite, audio des réunio
 ## Voir ce qui est parti
 
 - Sous une réponse, **Ce qui a été envoyé** montre ce que l'IA a lu.
-- En haut d'une note, une pastille dit où son audio a été transcrit.
+- En haut d'une note, une pastille dit quel modèle l'a transcrit.
 - **Réglages > Données et sauvegarde > Voir l'activité** liste les actions des 90 derniers jours.
 
 ## Pour aller plus loin

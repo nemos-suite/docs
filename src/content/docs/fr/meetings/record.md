@@ -9,7 +9,8 @@ Nemos enregistre ce que tu entends déjà : ton micro pour toi, le son de l'ordi
 
 - **Depuis Réunions** : clique sur **Nouvelle note**.
 - **Depuis un rendez-vous** : **Démarrer** ouvre la note et enregistre. **Préparer** ouvre la note sans enregistrer, pour écrire ton ordre du jour à l'avance.
-- **Depuis un appel** : quand une app d'appel ouvre ton micro, Nemos te propose de prendre des notes. Rien n'est enregistré sans ton clic. Ça se coupe dans **Réglages > Général > Appels**.
+- **Depuis ton agenda** : quand une réunion commence (des invités, ou un lien de visio), Nemos te propose de prendre des notes. Si ton agenda te prévient déjà, coupe-le dans **Réglages > Général > Appels**.
+- **Depuis un appel** : quand une app d'appel ouvre ton micro, Nemos te propose de prendre des notes. Rien n'est enregistré sans ton clic. Ça se coupe au même endroit.
 
 :::caution[Préviens les participants]
 Comme aucun robot n'apparaît dans la liste, c'est à toi de le dire. Dans beaucoup de pays, c'est obligatoire. Voir [Prévenir les participants](../consent/).

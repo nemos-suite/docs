@@ -23,11 +23,22 @@ In the same place, choose **External tool**, give it a name, then either:
 
 **Add and test** starts the server and lists its tools.
 
-## What goes ahead without asking you
+## Choose what goes ahead without asking you
 
-- A tool its server declares as **read-only** is used right away. Untick **Read-only: without asking me** to make it ask.
-- The others are offered to you with their parameters.
-- When Nemos has just read outside content, such as a web page or an attached file, it asks for your agreement again, even for read-only tools.
+Open the server in **Settings > Connectors**: each tool, and each group of tools, has its own level.
+
+| Level | What Nemos does |
+|---|---|
+| **Always allow** | Uses the tool without asking, even right after reading outside content |
+| **Ask, except with full access** | Shows you the call first, unless you gave full access in [the permissions](../../computer/permissions/) |
+| **Always ask** | Shows you the call first, every time |
+| **Block** | Never uses the tool |
+
+Until you choose, a tool its server declares as **Search and read** is used right away, and Nemos asks once per tool after reading outside content, such as a web page or an attached file.
+
+:::caution[Always allow is at your own risk]
+A page or an e-mail can hide instructions meant for the AI. With **Always allow** on a tool that changes or deletes things, nothing stops them from being followed.
+:::
 
 :::caution
 A server started by a command runs with your rights. Only add servers you trust.

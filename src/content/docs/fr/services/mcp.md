@@ -23,11 +23,22 @@ Au même endroit, choisis **Outil externe**, donne un nom, puis :
 
 **Ajouter et tester** lance le serveur et liste ses outils.
 
-## Ce qui part sans te demander
+## Choisir ce qui part sans te demander
 
-- Un outil que son serveur déclare en **lecture seule** est utilisé aussitôt. Décoche **Lecture seule : sans me demander** pour qu'il demande.
-- Les autres te sont proposés avec leurs paramètres.
-- Quand Nemos vient de lire un contenu extérieur, comme une page web ou un fichier joint, il redemande ton accord même en lecture seule.
+Ouvre le serveur dans **Réglages > Connecteurs** : chaque outil, et chaque groupe d'outils, a son niveau.
+
+| Niveau | Ce que fait Nemos |
+|---|---|
+| **Toujours autoriser** | Utilise l'outil sans demander, même juste après avoir lu un contenu extérieur |
+| **Demander, sauf en accès complet** | Te montre l'appel avant, sauf si tu as donné l'accès complet dans [les autorisations](../../computer/permissions/) |
+| **Toujours demander** | Te montre l'appel avant, à chaque fois |
+| **Bloquer** | N'utilise jamais l'outil |
+
+Tant que tu n'as rien choisi, un outil que son serveur déclare en **Chercher et lire** est utilisé aussitôt, et Nemos te demande une fois par outil après avoir lu un contenu extérieur, comme une page web ou un fichier joint.
+
+:::caution[« Toujours autoriser » est à tes risques]
+Une page ou un e-mail peut cacher des instructions destinées à l'IA. Avec **Toujours autoriser** sur un outil qui modifie ou supprime, rien n'empêche de les suivre.
+:::
 
 :::caution
 Un serveur lancé par une commande tourne avec tes droits. N'ajoute que des serveurs en qui tu as confiance.

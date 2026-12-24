@@ -33,6 +33,6 @@ The recap itself is written in Nemos's language.
 
 ## Where does the audio go?
 
-To the transcription model you chose. A badge at the top of the note says where it was processed. The audio is erased from your computer as soon as it's transcribed: only the text remains.
+To the transcription model you chose. The badge at the top of the note shows it. Click it to use another model from your list for the rest of this meeting, without changing your settings. The audio is erased from your computer as soon as it's transcribed: only the text remains.
 
 If transcription gets blocked, the audio is kept and nothing is lost. See [Transcription is blocked](../../help/troubleshooting/#transcription-is-blocked).

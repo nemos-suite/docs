@@ -9,7 +9,8 @@ Nemos records what you already hear: your microphone for you, the computer's sou
 
 - **From Meetings**: click **New note**.
 - **From an appointment**: **Start** opens the note and records. **Prepare** opens the note without recording, so you can write your agenda ahead of time.
-- **From a call**: when a calling app opens your microphone, Nemos offers to take notes. Nothing is recorded unless you click. You can turn this off in **Settings > General > Calls**.
+- **From your calendar**: when a meeting starts (guests, or a video link), Nemos offers to take notes. If your calendar already notifies you, turn this off in **Settings > General > Calls**.
+- **From a call**: when a calling app opens your microphone, Nemos offers to take notes. Nothing is recorded unless you click. You can turn this off in the same place.
 
 :::caution[Tell the participants]
 Since no robot shows up in the list, telling people is up to you. In many countries, it's required. See [Tell the participants](../consent/).
