@@ -1,13 +1,14 @@
 import { defineConfig } from "astro/config";
+import { satteri } from "@astrojs/markdown-satteri";
 import starlight from "@astrojs/starlight";
 
 // French typography: no line may start with « ? », « : » or a closing quote.
-const noBreak = () => (tree) => {
-  const walk = (n) => {
-    if (n.type === "text") n.value = n.value.replace(/ (?=[?!:;»])/g, "\u00a0").replace(/« /g, "«\u00a0");
-    if (n.tagName !== "code") n.children?.forEach(walk);
-  };
-  walk(tree);
+const noBreak = {
+  name: "no-break",
+  text(node, ctx) {
+    const value = node.value.replace(/ (?=[?!:;»])/g, "\u00a0").replace(/« /g, "«\u00a0");
+    if (value !== node.value) ctx.replaceNode(node, { type: "text", value });
+  },
 };
 
 const repo = "https://github.com/nemos-suite/docs";
@@ -20,7 +21,7 @@ export default defineConfig({
   site: "https://nemos-suite.github.io",
   base: "/docs",
   trailingSlash: "always",
-  markdown: { rehypePlugins: [noBreak] },
+  markdown: { processor: satteri({ mdastPlugins: [noBreak] }) },
   integrations: [
     starlight({
       title: "Nemos",
