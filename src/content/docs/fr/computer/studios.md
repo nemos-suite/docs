@@ -16,6 +16,16 @@ description: Activer ou couper ce que Nemos sait faire, recherche web, maquettes
 
 Les interrupteurs valent pour Nemos et pour tous tes agents. Éteindre un studio garde tes fichiers et tes réglages.
 
+## Créer ton propre outil
+
+La liste des studios est fixe, mais tu peux fabriquer un petit outil avec le studio **Maquettes** :
+
+1. Dans Dialogue, demande par exemple « fais-moi un convertisseur de devis en heures ».
+2. Essaie-le sous la réponse, et demande des changements.
+3. Clique sur **Garder en artefact** : il reste dans la barre de gauche et peut s'installer comme app.
+
+Pour changer l'allure de Nemos lui-même, vois [Changer l'apparence](../../start/appearance/).
+
 ## Demander un studio éteint
 
 Si ta demande a besoin d'un studio éteint, une carte **Studio désactivé** s'affiche dans la conversation. Clique sur **Activer** pour t'en servir, ou sur **Annuler** pour le laisser éteint. Nemos ne rallume jamais un studio sans ton accord.
