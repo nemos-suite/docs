@@ -1,24 +1,31 @@
 ---
-title: Choisir les studios
+title: Choisir les créateurs et les plugins
 description: Activer ou couper ce que Nemos sait faire, recherche web, maquettes, documents, tableurs, présentations et contrôle de l'ordinateur.
 ---
 
-**Réglages > Studios** a un interrupteur pour chaque chose que Nemos sait faire. Tout est activé au départ ; éteins ce qui ne te sert pas.
+**Réglages > Créateurs et plugins** a un interrupteur pour chaque chose que Nemos sait faire. Tout est activé au départ ; éteins ce qui ne te sert pas.
 
-| Studio | Ce qu'il fait |
+Les **créateurs** fabriquent des fichiers :
+
+| Créateur | Ce qu'il fait |
 |---|---|
-| **Recherche web** | Cherche en ligne et lit des pages |
 | **Maquettes** | Fait des pages et des écrans à [essayer dans la conversation](../../chat/documents/#essayer-une-maquette) |
 | **Documents** | Écrit des fichiers Word et Markdown |
 | **Tableurs** | Fait des fichiers Excel, avec des formules |
 | **Présentations** | Fait des diapos PowerPoint |
+
+Les **plugins** vont chercher ou agir en dehors de Nemos :
+
+| Plugin | Ce qu'il fait |
+|---|---|
+| **Recherche web** | Cherche en ligne et lit des pages |
 | **Contrôle de l'ordinateur** | [Agit sur ton ordinateur](../control/) : applis, fichiers, écran, clavier et terminal |
 
-Les interrupteurs valent pour Nemos et pour tous tes agents. Éteindre un studio garde tes fichiers et tes réglages.
+Les interrupteurs valent pour Nemos et pour tous tes agents. En éteindre un garde tes fichiers et tes réglages.
 
-## Créer ton propre outil
+## Créer un studio
 
-La liste des studios est fixe, mais tu peux fabriquer un petit outil avec le studio **Maquettes** :
+Un studio est une mini-app à toi, fabriquée avec le créateur **Maquettes** :
 
 1. Dans Dialogue, demande par exemple « fais-moi un convertisseur de devis en heures ».
 2. Essaie-le sous la réponse, et demande des changements.
@@ -26,9 +33,9 @@ La liste des studios est fixe, mais tu peux fabriquer un petit outil avec le stu
 
 Pour changer l'allure de Nemos lui-même, vois [Changer l'apparence](../../start/appearance/).
 
-## Demander un studio éteint
+## Demander quelque chose d'éteint
 
-Si ta demande a besoin d'un studio éteint, une carte **Studio désactivé** s'affiche dans la conversation. Clique sur **Activer** pour t'en servir, ou sur **Annuler** pour le laisser éteint. Nemos ne rallume jamais un studio sans ton accord.
+Si ta demande a besoin d'un créateur ou d'un plugin éteint, une carte **Désactivé dans tes réglages** s'affiche dans la conversation. Clique sur **Activer** pour t'en servir, ou sur **Annuler** pour le laisser éteint. Nemos ne rallume jamais rien sans ton accord.
 
 ## Recherche web
 

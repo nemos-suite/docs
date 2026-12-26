@@ -3,7 +3,7 @@ title: Let Nemos act on your computer
 description: Set up or turn off computer control, and see what Nemos can do, open, search, download, tidy up, print, click.
 ---
 
-Computer control is on at first, and Nemos asks for your go-ahead before every action. To set it up, open **Settings > Studios** and click **Set up** next to **Computer control**:
+Computer control is on at first, and Nemos asks for your go-ahead before every action. To set it up, open **Settings > Creators and plugins** and click **Set up** next to **Computer control**:
 
 1. Keep **Ask every time** to begin with.
 2. Untick what you don't want it to do.
@@ -13,7 +13,7 @@ Computer control is on at first, and Nemos asks for your go-ahead before every a
 When your request needs it, Nemos reads the active window, the clipboard and the allowed folders without asking you. What it reads goes to the AI you use.
 :::
 
-To turn everything off, use the **Computer control** switch in **Settings > Studios**. If you had already turned it off, it stays off after an update.
+To turn everything off, use the **Computer control** switch in **Settings > Creators and plugins**. If you had already turned it off, it stays off after an update.
 
 ## What you can ask
 
