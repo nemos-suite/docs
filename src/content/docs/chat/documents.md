@@ -10,7 +10,7 @@ Ask for a file in Chat:
 - "A six-slide presentation for the committee"
 - "A home page mock-up for Northwind"
 
-Nemos creates `.docx`, `.xlsx`, `.pptx`, `.md` and `.html` files. They open to the right of the conversation, except mock-ups, which appear under the answer. Each type has a switch in [Settings > Studios](../../computer/studios/).
+Nemos creates `.docx`, `.xlsx`, `.pptx`, `.md` and `.html` files. They open to the right of the conversation, except mock-ups, which appear under the answer. Each type has a switch in [Settings > Creators and plugins](../../computer/studios/).
 
 ## Change it
 

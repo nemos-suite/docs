@@ -35,7 +35,7 @@ export default defineConfig({
       editLink: { baseUrl: `${repo}/edit/main/` },
       lastUpdated: true,
       sidebar: [
-        section("Get started", "Démarrer", "start", ["install", "first-launch", "choose-your-ai", "first-meeting", "window-tour"], false),
+        section("Get started", "Démarrer", "start", ["install", "first-launch", "choose-your-ai", "first-meeting", "window-tour", "appearance"], false),
         section("Meetings", "Réunions", "meetings", ["record", "transcript", "improve-notes", "find", "share", "tasks", "calendar", "consent"], false),
         section("Chat", "Dialogue", "chat", ["talk", "voice", "documents", "memory"]),
         section("Dictation", "Dictée", "dictation", ["dictate", "dictionary"]),
