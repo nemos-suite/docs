@@ -3,15 +3,15 @@ title: Create an agent
 description: Give an agent a role, a folder, skills and permissions, starting from an example or a Claude agent.
 ---
 
-An agent runs a project: it has its own instruction, folder and sessions. You can have one for your accounts, one for a client, one for your website.
+An agent runs a project: it has its own soul, folder and sessions. You can have one for your accounts, one for a client, one for your website.
 
 1. In the left bar, on the **Agents** tab, click **Add a project agent**.
 2. Start from an example or a blank page.
-3. Give it a name and an **instruction**: its role, how it works, what it never does.
+3. Give it a name and a **soul**: its character, its role, how it works, what it never does.
 4. If you need to, add a project folder, [skills](../skills/), a model and a limit on calls per day.
 5. Click **Save**, then start a chat, a meeting or a code session with it.
 
-A good instruction is short and concrete:
+The soul does the job of the `SOUL.md` of other assistants. Keep it short and concrete:
 
 ```text
 You are my accounting assistant. You answer in figures, with no detours.

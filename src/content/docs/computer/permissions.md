@@ -11,7 +11,7 @@ On Linux with Wayland, this shortcut only works when the Nemos window is in fron
 
 ## Choose how much it asks
 
-In **Settings > Studios > Computer control > Permissions** (click **Set up** next to Computer control). The choice applies to Nemos and to all your agents.
+In **Settings > Creators and plugins > Computer control > Permissions** (click **Set up** next to Computer control). The choice applies to Nemos and to all your agents.
 
 | Mode | What goes ahead without asking you |
 |---|---|

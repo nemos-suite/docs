@@ -3,7 +3,7 @@ title: Laisser Nemos agir sur ton ordinateur
 description: Régler ou couper le contrôle de l'ordinateur, et ce que Nemos sait faire, ouvrir, chercher, télécharger, ranger, imprimer, cliquer.
 ---
 
-Le contrôle de l'ordinateur est activé au départ, et Nemos demande ton accord avant chaque action. Pour le régler, ouvre **Réglages > Studios** et clique sur **Régler** à côté de **Contrôle de l'ordinateur** :
+Le contrôle de l'ordinateur est activé au départ, et Nemos demande ton accord avant chaque action. Pour le régler, ouvre **Réglages > Créateurs et plugins** et clique sur **Régler** à côté de **Contrôle de l'ordinateur** :
 
 1. Garde **Demander à chaque fois** pour commencer.
 2. Décoche ce que tu ne veux pas qu'il fasse.
@@ -13,7 +13,7 @@ Le contrôle de l'ordinateur est activé au départ, et Nemos demande ton accord
 Quand ta demande en a besoin, Nemos lit la fenêtre active, le presse-papiers et les dossiers autorisés sans te demander. Ce qu'il lit part à l'IA que tu utilises.
 :::
 
-Pour tout couper, utilise l'interrupteur **Contrôle de l'ordinateur** dans **Réglages > Studios**. Si tu l'avais déjà coupé, il le reste après une mise à jour.
+Pour tout couper, utilise l'interrupteur **Contrôle de l'ordinateur** dans **Réglages > Créateurs et plugins**. Si tu l'avais déjà coupé, il le reste après une mise à jour.
 
 ## Ce que tu peux demander
 

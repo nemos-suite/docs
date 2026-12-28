@@ -10,7 +10,7 @@ Demande un fichier dans Dialogue :
 - « Une présentation de six diapos pour le comité »
 - « Une maquette de page d'accueil pour l'Atelier Lumen »
 
-Nemos crée des fichiers `.docx`, `.xlsx`, `.pptx`, `.md` et `.html`. Ils s'ouvrent à droite de la conversation, sauf les maquettes, qui s'affichent sous la réponse. Chaque type a son interrupteur dans [Réglages > Studios](../../computer/studios/).
+Nemos crée des fichiers `.docx`, `.xlsx`, `.pptx`, `.md` et `.html`. Ils s'ouvrent à droite de la conversation, sauf les maquettes, qui s'affichent sous la réponse. Chaque type a son interrupteur dans [Réglages > Créateurs et plugins](../../computer/studios/).
 
 ## Modifier
 

@@ -3,15 +3,15 @@ title: Créer un agent
 description: Donner à un agent un rôle, un dossier, des skills et des autorisations, à partir d'un exemple ou d'un agent Claude.
 ---
 
-Un agent dirige un projet : il a sa consigne, son dossier et ses sessions. Tu peux en avoir un pour ta compta, un pour un client, un pour ton site.
+Un agent dirige un projet : il a son âme, son dossier et ses sessions. Tu peux en avoir un pour ta compta, un pour un client, un pour ton site.
 
 1. Dans la barre de gauche, onglet **Agents**, clique sur **Ajouter un agent-projet**.
 2. Pars d'un exemple ou d'une page blanche.
-3. Donne-lui un nom et une **consigne** : son rôle, sa façon de travailler, ce qu'il ne fait jamais.
+3. Donne-lui un nom et une **âme** : son caractère, son rôle, sa façon de travailler, ce qu'il ne fait jamais.
 4. Ajoute si besoin un dossier de projet, des [skills](../skills/), un modèle et une limite d'appels par jour.
 5. Clique sur **Enregistrer**, puis commence avec lui un dialogue, une réunion ou une session de code.
 
-Une bonne consigne est courte et concrète :
+L'âme joue le rôle du `SOUL.md` d'autres assistants. Garde-la courte et concrète :
 
 ```text
 Tu es mon assistant comptable. Tu réponds en chiffres, sans détour.
